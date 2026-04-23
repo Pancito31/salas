@@ -1,0 +1,91 @@
+/* 🔹 RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 🔹 FONDO GENERAL */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #0d2b5c, #1e3c72);
+    color: #333;
+    padding: 20px;
+}
+
+/* 🔹 TITULO PRINCIPAL */
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* 🔹 TABLA */
+table {
+    width: 95%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.3);
+}
+
+/* 🔹 ENCABEZADO */
+table th {
+    background: #c9a227; /* dorado político */
+    color: white;
+    padding: 12px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+/* 🔹 CELDAS */
+table td, table th {
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+/* 🔹 FILAS */
+table tr {
+    transition: all 0.3s ease;
+}
+
+/* 🔥 EFECTO HOVER */
+table tr:hover {
+    background: #f5f5f5;
+    transform: scale(1.01);
+}
+
+/* 🔹 IMÁGENES */
+table img {
+    border-radius: 50%;
+    border: 2px solid #0d2b5c;
+    transition: transform 0.3s;
+}
+
+table img:hover {
+    transform: scale(1.2);
+}
+
+/* 🔹 PERFIL (texto largo) */
+table th:last-child {
+    text-align: justify;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+/* 🔹 RESPONSIVE */
+@media (max-width: 768px) {
+    table {
+        font-size: 12px;
+    }
+
+    table img {
+        width: 40px;
+        height: 40px;
+    }
+}
